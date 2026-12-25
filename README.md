@@ -1,6 +1,6 @@
 # Simulateur de drone FPV
 
-Version : 1.0.0 (2026-12-25)
+Version : 1.0.1 (2026-12-25)
 
 (ancien nom : FPV Racer)
 
@@ -39,10 +39,10 @@ Simulateur de drone FPV 3D dans le navigateur : acro, rates Betaflight, propwash
 Aucune installation : ouvrez `index.html` dans un navigateur, ou servez le dossier `public/web/` :
 
 ```bash
-npx --yes http-server . -p 5180 -c-1 -o
+python -m http.server 8000
 ```
 
-puis http://localhost:5180/loisirs/simulateur-drone-fpv/
+puis http://localhost:8000/loisirs/simulateur-drone-fpv/
 
 ## Structure
 
